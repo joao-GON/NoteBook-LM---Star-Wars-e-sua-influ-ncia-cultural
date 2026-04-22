@@ -1,6 +1,11 @@
-# Caderno Temático: O Fenômeno Star Wars e a Revolução da Cultura Pop 🎬
+# 🎬 Caderno Temático: O Fenômeno Star Wars e a Revolução da Cultura Pop
 
-Este repositório contém um estudo aprofundado sobre como a saga Star Wars transcendeu as telas de cinema para se tornar um pilar fundamental da cultura pop moderna, utilizando técnicas de IA Generativa para curadoria e síntese de conhecimento.
+![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) 
+[![Licence](https://img.shields.io/github/license/Ileriayo/markdown-badges?style=for-the-badge)](./LICENSE)  
+
+ Este repositório contém um estudo aprofundado sobre como a saga Star Wars transcendeu as telas de cinema para se tornar um pilar fundamental da cultura pop moderna, utilizando técnicas de IA Generativa para curadoria e síntese de conhecimento.
+
+ ---
 
 <img width="1887" height="871" alt="image" src="https://github.com/user-attachments/assets/4e8748a4-27a8-402f-a080-171c25108426" />
 
